@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Login - ModernTech HR</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="login-wrapper">
+
+    <div class="login-window">
+
+      <img src="asset/Logo.avif" alt="Logo" class="login-logo">
+
+      <h4 class="text-center mb-4">ModernTech HR</h4>
+
+      <div class="mb-3">
+        <label class="form-label">Username</label>
+        <input id="username" class="form-control" placeholder="Enter your username">
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Password</label>
+        <input id="password" type="password" class="form-control" placeholder="Enter your password">
+      </div>
+
+      <div id="login-message" class="text-danger mb-2"></div>
+
+      <button class="btn btn-primary w-100" onclick="loginUser()">Login</button>
+
+      <div class="small-muted mt-3">&copy; 2024 ModernTech Inc.</div>
+    </div>
+
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
